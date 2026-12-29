@@ -3,13 +3,6 @@
 # UdyamSathi (उद्यमसाथी)
 ### Voice-First, Bilingual Multi-Agent GenAI Co-Founder for India’s Underserved Entrepreneurs
 
-[![Hackathon](https://img.shields.io/badge/GHCI%2027-Round%202%20Finalist-ff6b00?style=for-the-badge)](https://mycareernet.co/events/ghci-27-hackathon-problem-statements/)
-[![Problem Statement](https://img.shields.io/badge/PS1-Founder's%20Edge-0f766e?style=for-the-badge)](#1-solution-overview--key-features)
-[![GenAI](https://img.shields.io/badge/GenAI-Gemini%202.5%20Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](#3-genai-models--components-used)
-[![Backend](https://img.shields.io/badge/FastAPI-Python%203.11-009688?style=for-the-badge&logo=fastapi&logoColor=white)](#2-technology-stack--system-architecture)
-[![Frontend](https://img.shields.io/badge/React%2018-Vite%20%2B%20Tailwind-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#2-technology-stack--system-architecture)
-[![Security](https://img.shields.io/badge/Privacy-PII%20Shield%20%2B%20JWT-16a34a?style=for-the-badge)](#5-security-privacy--responsible-ai-considerations)
-
 > **"Human-Centered AI: Solving for Scale, Solving for All"**  
 > Turning a 60-second Hindi or English voice note into stress-tested unit economics, verified central/state government schemes, and a live WhatsApp storefront.
 
