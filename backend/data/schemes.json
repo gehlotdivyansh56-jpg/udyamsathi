@@ -1,0 +1,225 @@
+[
+  {
+    "id": "pm-mudra-shishu",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY) - Shishu & Kishore",
+    "name_hi": "प्रधानमंत्री मुद्रा योजना (PMMY) - शिशु एवं किशोर",
+    "category": "Capital / Micro-Loan",
+    "ministry": "Ministry of Finance, Govt. of India",
+    "max_amount": "Up to ₹50,000 (Shishu) / ₹50,000 to ₹5 Lakh (Kishore)",
+    "subsidy_or_interest": "Collateral-free micro-credit at bank MCLR-linked rates; no processing fee for Shishu loans at most PSBs.",
+    "eligibility": [
+      "Any Indian citizen with a viable non-farm micro-enterprise (manufacturing, trading, services, food processing).",
+      "First-time entrepreneurs, women founders, and small-town shopkeepers/home businesses.",
+      "No collateral or third-party guarantee required."
+    ],
+    "documents_required": [
+      "Aadhaar Card & PAN Card",
+      "Passport-size photographs",
+      "Business address proof & simple 1-page business plan / quotation",
+      "Udyam Registration (recommended)"
+    ],
+    "target_profiles": ["all", "women", "small_town", "first_time", "food", "retail", "tailoring", "services"],
+    "source_url": "https://www.mudra.org.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "pmegp-kvic",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "name_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP)",
+    "category": "Capital Subsidy / Grant",
+    "ministry": "Ministry of MSME (implemented by KVIC)",
+    "max_amount": "Up to ₹50 Lakh (Manufacturing) / ₹20 Lakh (Service)",
+    "subsidy_or_interest": "25%–35% margin money subsidy in rural areas and 15%–25% in urban areas (35% rural / 25% urban for women, SC/ST, OBC, minorities).",
+    "eligibility": [
+      "Age 18+ years; minimum 8th pass required only for projects above ₹10 Lakh (manufacturing) or ₹5 Lakh (service).",
+      "Only for NEW micro-enterprise projects (not existing units).",
+      "Special higher subsidy (25% urban / 35% rural) for Women entrepreneurs."
+    ],
+    "documents_required": [
+      "Aadhaar & PAN",
+      "Project Report (Unit Economics & Machinery/Working Capital)",
+      "Rural/Urban area certificate & Special Category certificate (if applicable)",
+      "EDP training undertaking"
+    ],
+    "target_profiles": ["women", "rural", "small_town", "first_time", "manufacturing", "food", "tailoring"],
+    "source_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India Scheme for Women & SC/ST Entrepreneurs",
+    "name_hi": "स्टैंड-अप इंडिया योजना (महिला एवं SC/ST उद्यमियों हेतु)",
+    "category": "Growth Capital / Bank Loan",
+    "ministry": "Department of Financial Services, Ministry of Finance",
+    "max_amount": "₹10 Lakh to ₹1 Crore composite loan",
+    "subsidy_or_interest": "Composite loan (term loan + working capital) covering up to 85% of project cost; RuPay debit card for working capital.",
+    "eligibility": [
+      "Woman entrepreneur or SC/ST entrepreneur aged 18+ years.",
+      "Greenfield (first-time) enterprise in manufacturing, services, agri-allied, or trading.",
+      "Borrower must not be in default to any bank/financial institution."
+    ],
+    "documents_required": [
+      "Identity & Address Proof (Aadhaar, PAN)",
+      "Detailed Project Report & Cash Flow Projection",
+      "Proof of Greenfield venture & Udyam Registration"
+    ],
+    "target_profiles": ["women", "first_time", "manufacturing", "services", "food", "retail"],
+    "source_url": "https://www.standupmitra.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "udyam-registration",
+    "name": "Udyam Registration (MSME Formalization Portal)",
+    "name_hi": "उद्यम पंजीकरण (MSME औपचारिक पंजीकरण)",
+    "category": "Registration & Compliance",
+    "ministry": "Ministry of MSME, Govt. of India",
+    "max_amount": "Free (₹0 government fee)",
+    "subsidy_or_interest": "Unlocks priority sector lending, collateral-free CGTMSE coverage, government tender preference, and protection against delayed buyer payments.",
+    "eligibility": [
+      "Any micro, small, or medium enterprise (Investment ≤ ₹1 Cr, Turnover ≤ ₹5 Cr for Micro).",
+      "Requires only Aadhaar number and PAN (GSTIN optional if below turnover threshold)."
+    ],
+    "documents_required": [
+      "Aadhaar linked to mobile number (OTP)",
+      "PAN Card & Bank Account details (IFSC)"
+    ],
+    "target_profiles": ["all", "women", "small_town", "first_time", "food", "retail", "tailoring", "services", "manufacturing"],
+    "source_url": "https://udyamregistration.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "fssai-basic-registration",
+    "name": "FSSAI Basic Food Business Registration",
+    "name_hi": "FSSAI बेसिक खाद्य व्यवसाय पंजीकरण",
+    "category": "Licensing & Compliance",
+    "ministry": "Food Safety and Standards Authority of India (MoHFW)",
+    "max_amount": "₹100 per year government fee (Turnover < ₹12 Lakh/year)",
+    "subsidy_or_interest": "Mandatory legal license to sell homemade pickles, papad, snacks, bakery, or catering products online or in local shops.",
+    "eligibility": [
+      "Petty food manufacturers, home kitchens, hawkers, and small retailers with annual turnover up to ₹12 Lakh."
+    ],
+    "documents_required": [
+      "Passport-size photo & Aadhaar/Voter ID",
+      "Proof of kitchen/premises (Electricity bill or Rent Agreement)",
+      "Simple food category declaration (Form A)"
+    ],
+    "target_profiles": ["food", "home_business", "women", "small_town"],
+    "source_url": "https://foscos.fssai.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "gst-exemption-composition",
+    "name": "GST Threshold Exemption & Composition Scheme",
+    "name_hi": "GST छूट सीमा एवं कम्पोज़िशन योजना",
+    "category": "Tax & Compliance",
+    "ministry": "GST Council, Ministry of Finance",
+    "max_amount": "₹0 GST registration required below ₹40 Lakh (Goods) / ₹20 Lakh (Services) intra-state turnover",
+    "subsidy_or_interest": "Small intra-state sellers below threshold save compliance costs; Composition Scheme offers flat 1% tax for manufacturers/traders up to ₹1.5 Cr.",
+    "eligibility": [
+      "Intra-state micro-entrepreneurs selling within their own state.",
+      "Note: Inter-state e-commerce marketplace sellers may require GSTIN unless exempt under specific micro-seller rules."
+    ],
+    "documents_required": [
+      "PAN, Aadhaar, Bank Statement, Business Address Proof (only if registering)"
+    ],
+    "target_profiles": ["all", "food", "retail", "tailoring", "services", "manufacturing"],
+    "source_url": "https://www.gst.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": "PM Vishwakarma Yojana (Artisans & Tailors)",
+    "name_hi": "पीएम विश्वकर्मा योजना (कारीगर एवं दर्जी हेतु)",
+    "category": "Skill + Toolkit + Credit",
+    "ministry": "Ministry of MSME, Govt. of India",
+    "max_amount": "₹15,000 toolkit e-voucher + up to ₹3 Lakh collateral-free loan at 5% fixed interest",
+    "subsidy_or_interest": "5% concessional interest rate (capped) + ₹500/day stipend during 5–7 day skill upskilling + digital transaction incentives.",
+    "eligibility": [
+      "Traditional artisans and craftspeople across 18 trades including Tailors (Darzi), Potters, Carpenters, Cobblers, Basket/Mat makers.",
+      "Age 18+ years, self-employed in unorganized sector."
+    ],
+    "documents_required": [
+      "Aadhaar Card, Mobile Number, Bank Account",
+      "Ration Card / Family ID"
+    ],
+    "target_profiles": ["tailoring", "artisan", "women", "rural", "small_town"],
+    "source_url": "https://pmvishwakarma.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "mahila-samriddhi-nsfdc",
+    "name": "Mahila Samriddhi Yojana (Micro-Finance for Women)",
+    "name_hi": "महिला समृद्धि योजना (महिला सूक्ष्म वित्त)",
+    "category": "Women-Focused Credit",
+    "ministry": "Ministry of Social Justice & Empowerment / State Women Development Corporations",
+    "max_amount": "Up to ₹1,40,000 per woman entrepreneur / SHG member",
+    "subsidy_or_interest": "Concessional interest rate (~4%–7% p.a.) for women entrepreneurs from target groups / Self-Help Groups.",
+    "eligibility": [
+      "Women entrepreneurs aged 18–55 years.",
+      "Can be availed individually or via Women Self-Help Groups (SHGs)."
+    ],
+    "documents_required": [
+      "Aadhaar, Income/Category Certificate, SHG Membership (if applicable), Bank Passbook"
+    ],
+    "target_profiles": ["women", "shg", "rural", "small_town", "tailoring", "food"],
+    "source_url": "https://www.myscheme.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "up-cm-yuva",
+    "name": "UP Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+    "name_hi": "उ.प्र. मुख्यमंत्री युवा उद्यमी विकास अभियान (CM-YUVA)",
+    "category": "State Capital Grant + Interest-Free Loan (UP)",
+    "ministry": "Department of MSME & Export Promotion, Govt. of Uttar Pradesh",
+    "max_amount": "Up to ₹5 Lakh interest-free loan + 10% margin money grant",
+    "subsidy_or_interest": "100% interest-free credit for 4 years + 10% state margin subsidy; 50% digital transaction incentive.",
+    "eligibility": [
+      "Resident of Uttar Pradesh (Lucknow, Varanasi, Kanpur, etc.) aged 21–40 years.",
+      "Minimum 8th pass + skill certificate (tailoring, food, services, manufacturing)."
+    ],
+    "documents_required": [
+      "Aadhaar, UP Domicile, Educational/Skill Certificate, Project Report, Bank Passbook"
+    ],
+    "target_profiles": ["uttar pradesh", "lucknow", "varanasi", "tailoring", "food", "services", "women", "first_time"],
+    "source_url": "https://diupmsme.upsdc.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "raj-indira-mahila-shakti",
+    "name": "Rajasthan Indira Mahila Shakti Udyam Protsahan Yojana",
+    "name_hi": "राजस्थान इंदिरा महिला शक्ति उद्यम प्रोत्साहन योजना",
+    "category": "State Women Entrepreneurship Subsidy (Rajasthan)",
+    "ministry": "Directorate of Women Empowerment, Govt. of Rajasthan",
+    "max_amount": "Up to ₹50 Lakh loan (individual) / ₹1 Crore (SHG)",
+    "subsidy_or_interest": "25% capital subsidy (30% for SC/ST/widow/divyang women) on project cost.",
+    "eligibility": [
+      "Women entrepreneurs / SHGs residing in Rajasthan (Jaipur, Udaipur, Jodhpur, etc.), age 18+.",
+      "Covers manufacturing, food processing, tailoring, and service ventures."
+    ],
+    "documents_required": [
+      "Jan Aadhaar / Aadhaar, Rajasthan Residence Proof, Project Report, Bank Account"
+    ],
+    "target_profiles": ["rajasthan", "jaipur", "women", "shg", "food", "tailoring", "first_time"],
+    "source_url": "https://wcd.rajasthan.gov.in/",
+    "verified_as_of": "2026-12-01"
+  },
+  {
+    "id": "bihar-mukhyamantri-udyami",
+    "name": "Bihar Mukhyamantri Mahila / Yuva Udyami Yojana",
+    "name_hi": "बिहार मुख्यमंत्री महिला / युवा उद्यमी योजना",
+    "category": "State Grant + Low-Interest Loan (Bihar)",
+    "ministry": "Department of Industries, Govt. of Bihar",
+    "max_amount": "Up to ₹10 Lakh (50% Grant up to ₹5L + 50% Loan)",
+    "subsidy_or_interest": "50% direct non-refundable grant (max ₹5 Lakh); remaining 50% at 0% interest for women and 1% for youth.",
+    "eligibility": [
+      "Permanent resident of Bihar (Gaya, Patna, etc.), 10+2 / ITI / Diploma.",
+      "For setting up new micro/small manufacturing or service units."
+    ],
+    "documents_required": [
+      "Aadhaar, Bihar Domicile, 10+2 / Skill Certificate, PAN, Current Bank Account"
+    ],
+    "target_profiles": ["bihar", "gaya", "patna", "services", "manufacturing", "women", "first_time"],
+    "source_url": "https://udyami.bihar.gov.in/",
+    "verified_as_of": "2026-12-01"
+  }
+]
